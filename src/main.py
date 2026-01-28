@@ -22,17 +22,12 @@ def main():
 
         elif choice == "2":
             mode = show_conversion_menu()
-
-            # ────────────────────────────────
-            # Allow multiple selection
             selected = select_file_or_archive(multiple=True)
-            # ────────────────────────────────
 
             if not selected:
                 continue
 
-            # make sure we always work with a list
-            files = selected if isinstance(selected, list) else [selected]
+            files = selected if isinstance(selected, list) else [selected] # make sure its a list
 
             export_base = get_export_path()
 
@@ -83,7 +78,6 @@ def main():
             warning("Invalid choice")
             input("\nPress Enter...")
 
-# ────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
     try:
         main()

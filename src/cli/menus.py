@@ -43,13 +43,11 @@ def modify_texture_patterns():
     patterns = TexturePatterns.get_instance()
     print("\nCurrent texture name patterns (case-insensitive substring match):")
     
-    # Show current values
     for category, keywords in patterns.items():
         print(f"  {category:8} : {', '.join(keywords)}")
 
     print("\nEnter new values (comma separated) or press Enter to keep current\n")
 
-    # Ask for each category
     for category, keywords in patterns.items():
         current = ", ".join(keywords)
         prompt = f"  {category.capitalize():10} :  "

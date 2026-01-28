@@ -15,9 +15,6 @@ from ..cli.console import info, success, warning, error, header
 from .core import convert_single_image
 
 def process_normal_spec_archive(archive_path: str, export_base_dir: str):
-    """
-    Extract archive -> Look for Normal/Color/Roughness Textures -> Convert them
-    """
     archive_name = Path(archive_path).stem
     export_dir = os.path.join(export_base_dir, archive_name)
 
